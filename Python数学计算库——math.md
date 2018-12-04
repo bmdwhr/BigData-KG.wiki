@@ -1,0 +1,1 @@
+[python的math库用法](https://docs.python.org/3/library/math.html)
